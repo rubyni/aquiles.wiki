@@ -1,4 +1,4 @@
-    $ git fetch https://github.com/paulomcnally/aquiles.git base-auth:base-auth
+    $ git fetch https://github.com/rubyni/aquiles.git base-auth:base-auth
     $ git merge base-auth
 
 # Environment vars to heroku
